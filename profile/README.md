@@ -6,6 +6,7 @@
 [![ModelScope](https://img.shields.io/badge/ModelScope-Lifeint-624aff.svg)](https://www.modelscope.cn/profile/Lifeint)
 [![Dataset DOI](https://img.shields.io/badge/Dataset%20DOI-10.5281%2Fzenodo.25776136-blue.svg)](https://doi.org/10.5281/zenodo.25776136)
 [![Tool DOI](https://img.shields.io/badge/Tool%20DOI-10.5281%2Fzenodo.25776144-blue.svg)](https://doi.org/10.5281/zenodo.25776144)
+[![Wikidata](https://img.shields.io/badge/Wikidata-Q143370206-006699.svg)](https://www.wikidata.org/wiki/Q143370206)
 
 Open extracellular vesicle (EV) research benchmarks, **MISEV2023** compliance tooling, and verified scientific evidence curated by **Xiamen Lifeint Technology Co., Ltd.** (厦门生命互联科技有限公司, joint EV research laboratory with Xiamen University).
 
@@ -54,4 +55,4 @@ Open extracellular vesicle (EV) research benchmarks, **MISEV2023** compliance to
 - [ExoQuote](https://www.lifeint.cn/quote/?utm_source=github) · [Primer Workbench](https://www.lifeint.cn/primer/?utm_source=github) · [PhytoBase (EV Atlas)](https://www.lifeint.cn/atlas/?utm_source=github) · [ExoDesign](https://www.lifeint.cn/exosome-design) · [EV Studio](https://www.lifeint.cn/studio/) · [OmicsLink](https://www.lifeint.cn/omics/) · [ExoInformatics](https://www.lifeint.cn/rna/)
 - Technical guides (no source code released): [EV RNA Primer Design & qPCR Guide](https://www.lifeint.cn/guides/ev-primer-qpcr-validation-guide.html?locale=en-US) · [Plant PDNV 3 g Pilot & Metabolomics Guide](https://www.lifeint.cn/guides/plant-ev-metabolomics-pilot-guide.html?locale=en-US)
 - Public inquiry: `info@lifeint.cn` · `+86 592 579 2117`
-- Official channels: [LinkedIn](https://www.linkedin.com/company/lifeint-evs/) · [X](https://x.com/Lifeint_Exosome) · [YouTube](https://www.youtube.com/@Lifeint-EXO) · [Telegram](https://t.me/lifeint_evslab)
+- Official entity & channels: [Wikidata (Q143370206)](https://www.wikidata.org/wiki/Q143370206) · [LinkedIn](https://www.linkedin.com/company/lifeint-evs/) · [X](https://x.com/Lifeint_Exosome) · [YouTube](https://www.youtube.com/@Lifeint-EXO) · [Telegram](https://t.me/lifeint_evslab)
