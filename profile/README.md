@@ -26,7 +26,7 @@ Open extracellular vesicle (EV) research benchmarks, **MISEV2023** compliance to
 | `EV-Research-Buyer-QA` | 42 high-intent bilingual EV research & procurement QA pairs | CC-BY-4.0 | [Hugging Face](https://huggingface.co/datasets/Lifeint-EVs/EV-Research-Buyer-QA) · [ModelScope](https://www.modelscope.cn/datasets/Lifeint/EV-Research-Buyer-QA) |
 | `EV-Published-Evidence-Corpus` | 66 verified real-name SCI publications citing reagents, sequencing & kits | CC-BY-4.0 | [Hugging Face](https://huggingface.co/datasets/Lifeint-EVs/EV-Published-Evidence-Corpus) · [ModelScope](https://www.modelscope.cn/datasets/Lifeint/EV-Published-Evidence-Corpus) |
 | `Plant-Nanovesicles-Literature-Index` | 14 medicinal/dietary PDNV species + 2 verified plant EV reviews | CC-BY-4.0 | [Hugging Face](https://huggingface.co/datasets/Lifeint-EVs/Plant-Nanovesicles-Literature-Index) · [ModelScope](https://www.modelscope.cn/datasets/Lifeint/Plant-Nanovesicles-Literature-Index) |
-| `Lifeint EVs Lab` (`protocols.io`) | 3 open wet-lab & QC protocols (submitted for review; Crossref DOIs pending) | Open Access | [protocols.io Workspace](https://www.protocols.io/file-manager/8134906B042A11F286FE0A58A9FEAC02) |
+| `Lifeint EVs Lab` (`protocols.io`) | 3 open wet-lab & QC protocols (revision pending author metadata) | Open Access | [protocols.io Workspace](https://www.protocols.io/file-manager/8134906B042A11F286FE0A58A9FEAC02) |
 
 ## Quick Comparison: 9 EV Isolation Workflows (CNY)
 
