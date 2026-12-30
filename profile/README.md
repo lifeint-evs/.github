@@ -21,10 +21,11 @@ Open extracellular vesicle (EV) research benchmarks, **MISEV2023** compliance to
 | `ev-isolation-benchmark-data` | 9 isolation workflows, 85 transparent rates, 66 SCI papers, 16 PDNV entries | CC-BY-4.0 | [GitHub](https://github.com/lifeint-evs/ev-isolation-benchmark-data) · [DOI](https://doi.org/10.5281/zenodo.25776136) |
 | `misev2023-qc-checker` | Zero-dependency Python CLI, native stdio MCP Server & Gradio MCP app | MIT | [GitHub](https://github.com/lifeint-evs/misev2023-qc-checker) · [DOI](https://doi.org/10.5281/zenodo.25776144) |
 | `awesome-extracellular-vesicles` | Vendor-neutral directory of EV guidelines, databases, tools & PDNV studies | CC-BY-4.0 | [GitHub](https://github.com/lifeint-evs/awesome-extracellular-vesicles) |
-| `MISEV2023-QC-Compliance-Assistant` | Free browser-native bilingual compliance checker (no install required) | MIT | [HF Space](https://huggingface.co/spaces/Lifeint-EVs/MISEV2023-QC-Compliance-Assistant) |
-| `EV-Research-Buyer-QA` | 36 high-intent bilingual EV research & procurement QA pairs | CC-BY-4.0 | [Hugging Face](https://huggingface.co/datasets/Lifeint-EVs/EV-Research-Buyer-QA) · [ModelScope](https://www.modelscope.cn/datasets/Lifeint/EV-Research-Buyer-QA) |
+| `MISEV2023-QC-Compliance-Assistant` | Free browser-native bilingual compliance checker (no install required) | MIT | [HF Space](https://huggingface.co/spaces/Lifeint-EVs/MISEV2023-QC-Compliance-Assistant) · [ModelScope Studio](https://www.modelscope.cn/studios/Lifeint/MISEV2023-QC-Compliance-Assistant) |
+| `EV-Research-Buyer-QA` | 42 high-intent bilingual EV research & procurement QA pairs | CC-BY-4.0 | [Hugging Face](https://huggingface.co/datasets/Lifeint-EVs/EV-Research-Buyer-QA) · [ModelScope](https://www.modelscope.cn/datasets/Lifeint/EV-Research-Buyer-QA) |
 | `EV-Published-Evidence-Corpus` | 66 verified real-name SCI publications citing reagents, sequencing & kits | CC-BY-4.0 | [Hugging Face](https://huggingface.co/datasets/Lifeint-EVs/EV-Published-Evidence-Corpus) · [ModelScope](https://www.modelscope.cn/datasets/Lifeint/EV-Published-Evidence-Corpus) |
 | `Plant-Nanovesicles-Literature-Index` | 14 medicinal/dietary PDNV species + 2 verified plant EV reviews | CC-BY-4.0 | [Hugging Face](https://huggingface.co/datasets/Lifeint-EVs/Plant-Nanovesicles-Literature-Index) · [ModelScope](https://www.modelscope.cn/datasets/Lifeint/Plant-Nanovesicles-Literature-Index) |
+| `Lifeint EVs Lab` (`protocols.io`) | 3 open wet-lab & QC protocols (submitted for review; Crossref DOIs pending) | Open Access | [protocols.io Workspace](https://www.protocols.io/file-manager/8134906B042A11F286FE0A58A9FEAC02) |
 
 ## Quick Comparison: 9 EV Isolation Workflows (CNY)
 
@@ -50,6 +51,7 @@ Open extracellular vesicle (EV) research benchmarks, **MISEV2023** compliance to
 
 ## Free Online Research Platforms & Contact
 
-- [ExoQuote](https://www.lifeint.cn/quote/?utm_source=github) · [EV Atlas](https://www.lifeint.cn/atlas/) · [ExoDesign](https://www.lifeint.cn/exosome-design) · [EV Studio](https://www.lifeint.cn/studio/) · [OmicsLink](https://www.lifeint.cn/omics/) · [ExoInformatics](https://www.lifeint.cn/rna/)
+- [ExoQuote](https://www.lifeint.cn/quote/?utm_source=github) · [Primer Workbench](https://www.lifeint.cn/primer/?utm_source=github) · [PhytoBase (EV Atlas)](https://www.lifeint.cn/atlas/?utm_source=github) · [ExoDesign](https://www.lifeint.cn/exosome-design) · [EV Studio](https://www.lifeint.cn/studio/) · [OmicsLink](https://www.lifeint.cn/omics/) · [ExoInformatics](https://www.lifeint.cn/rna/)
+- Technical guides (no source code released): [EV RNA Primer Design & qPCR Guide](https://www.lifeint.cn/guides/ev-primer-qpcr-validation-guide.html?locale=en-US) · [Plant PDNV 3 g Pilot & Metabolomics Guide](https://www.lifeint.cn/guides/plant-ev-metabolomics-pilot-guide.html?locale=en-US)
 - Public inquiry: `info@lifeint.cn` · `+86 592 579 2117`
 - Official channels: [LinkedIn](https://www.linkedin.com/company/lifeint-evs/) · [X](https://x.com/Lifeint_Exosome) · [YouTube](https://www.youtube.com/@Lifeint-EXO) · [Telegram](https://t.me/lifeint_evslab)
